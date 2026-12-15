@@ -12,6 +12,10 @@ This compilation records observations from different sources on different dates.
 
 You may use, reproduce and adapt this project's original documentation and compilation under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribute kimmi0815, cite the version and link to the source tables, and indicate changes. This grant covers only rights held by the compiler. Original sources and third-party material retain their own terms. No rights over personal information are granted by this notice. The verification script may be used, copied and modified with attribution.
 
+## Collection and attribution
+
+[Collection windows](data/source_dates.csv) distinguish retrievals from event dates and later processing. The activity and equipment tables contain national figures as reported. The equipment increments derive from [Petro Ivaniuk’s equipment compilation](https://github.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/blob/dd0e2f68e1b8b74c1139ee0cd9af2d4985e36481/data/russia_losses_equipment.json), used under the [MIT license](LICENSE-PetroIvaniuk.txt). The new release contains no satellite fire series.
+
 ## Corrections
 
 Report table or processing problems via [Issues](https://github.com/kimmi0815/ukraine-war-data/issues). For a roster correction, give only the version, record ID and type of problem. Do not post names, personal documents, family information or contact details. Corrections to source listings should also be directed to the original publisher. A corrected release should state which tables changed. Identifiers are version-specific. Downloaded copies cannot be recalled.

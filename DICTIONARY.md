@@ -1,8 +1,42 @@
-# Data dictionary · v1.0.0
+# Data dictionary · v1.1.0
 
 [Machine-readable schema and SHA-256 hashes](catalog.json) · [Sources](NOTICE.md)
 
 The same table names apply to CSV and Parquet. A blank CSV field maps to null. Dates are inclusive, in local reporting calendars. Dates of events, publication and snapshot collection can differ.
+
+## Activity and equipment
+
+The three **activity** tables cover 15 indicators on the same calendar. Each row of **activity_daily** corresponds to a target day. **activity_weekly** and **activity_monthly** contain daily means, rounded to one decimal. In contrast, the original **weekly** and **monthly** tables contain observed subtotals. Join the tables on both period boundaries.
+
+| Field | Source measure | Unit per day |
+|---|---|---|
+| kamikaze_drones | One-way attack drones reported in Ukrainian morning summaries | units |
+| shellings_total | Total shelling incidents | incidents |
+| guided_bombs | Guided aerial bombs (KAB) | units |
+| air_strikes | Air strikes | strikes |
+| mlrs_shellings | Multiple-launch rocket system fire | incidents |
+| missile_strikes | Missile strikes, counted by strike | strikes |
+| ua_targets_total | Reported targets of Ukrainian strikes | targets |
+| contacts | Combat engagements, same series as daily.contacts | engagements |
+| la_fpv, la_lancet, la_umpk | LostArmour statistics for the respective tags | listed episodes |
+| ru_uav_losses | Reported Russian UAV losses | units |
+| ru_artillery_losses | Reported Russian field artillery losses | units |
+| ru_tank_apc_losses | Sum of tank and armored combat vehicle increments | vehicles |
+| ru_vehicle_losses | Combined vehicles and fuel tanks category | units |
+
+**Morning reports.** The first seven fields come from Ukrainian summaries of the preceding 24 hours. The first six describe reported Russian activity. They can overlap. Do not sum them. The seventh counts reported targets, without assessing outcomes. morning_report_date is the corresponding reporting slot. morning_status distinguishes full text (observed), a short post (short_post_only) and no report available (not_observed). morning_url points to the selected source when available. Qualifiers retain exact, greater_than, approx and zero_stated wording. Exact describes precision in the report. Silence on a measure leaves it blank. Contacts have a separate selection rule, including some intraday reports, in contacts.csv.
+
+**Video statistics.** The three chart series use video_daily.published. To reproduce the chart, an absent tag-day within 2024-05-01 to 2026-12-03 is set to zero in activity_daily only. These zeros do not confirm the absence of an event or a post. Outside that window the series are blank. Use video_daily to keep absent rows distinct. Neither the number of unique videos nor the number of verified losses can be inferred from these counts.
+
+**Equipment.** The source is [Petro Ivaniuk's pinned compilation of Ukrainian reports](https://github.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/blob/dd0e2f68e1b8b74c1139ee0cd9af2d4985e36481/data/russia_losses_equipment.json). The comparison date is one day before equipment_report_date. Daily changes use adjacent cumulative figures. The first four irregular dates, unavailable differences and negative corrections are blank. Tank and armored vehicle increments must both exist. Negative corrections are screened after the two increments are added. The combined vehicle series begins on 2022-04-30. The last equipment target date is 2026-12-02. These are reported changes and their sum can differ from the net cumulative change.
+
+**Averages.** Each field has a matching _days count of nonblank daily values, including chart zeros. Weekly periods run Saturday through Friday. To match the original chart, means require at least three values per week and five per month. Missile strikes require just one value. The partial month of December 2026 also requires just one. For direct comparisons, inspect day counts and align the underlying dates before calculating new statistics.
+
+## Collection dates
+
+**source_dates** gives the provenance of the series and the unchanged v1.0.0 roster files. The tables field is a space-separated list of table names. component identifies the indicator or source subset. acquired_from and acquired_to give an acquisition window, a single logged response time, or a date-only snapshot. Timestamps carry a UTC offset or Z. Date-only values preserve the original reporting precision. compiled_at gives extraction or compilation time where recorded. Empty timestamps are unknown. No file modification dates were used to infer collection times.
+
+coverage_start and coverage_end describe the reference window specified in the notes or the first and last populated days for an activity indicator. series_days counts populated calendar days for that indicator, including any chart zero-fill. These fields are independent of collection time. The release date is 2026-12-15. The underlying snapshots were not refreshed for this release.
 
 ## Calendar tables
 

@@ -1,0 +1,30 @@
+﻿tables,component,source,acquired_from,acquired_to,compiled_at,coverage_start,coverage_end,series_days,notes
+activity_daily activity_weekly activity_monthly,kamikaze_drones,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2023-04-22,2026-12-02,780,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,shellings_total,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2024-05-17,2026-12-02,896,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,guided_bombs,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2023-06-12,2026-12-02,901,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,air_strikes,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2022-10-09,2026-12-02,1413,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,mlrs_shellings,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2022-10-09,2026-12-01,1309,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,missile_strikes,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2022-05-03,2026-11-25,1054,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly,ua_targets_total,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-07T09:12:28.668375+00:00,2022-06-14,2026-12-02,1420,Archive job window in JST. Extraction in UTC.
+activity_daily activity_weekly activity_monthly daily weekly monthly contacts,contacts,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-03T16:09:44+00:00,2023-05-12,2026-12-02,1292,Combat engagements only.
+sectors,sector contacts,UA official Telegram channels,2026-12-04T00:13:57+09:00,2026-12-04T01:06:05+09:00,2026-12-03T16:09:44+00:00,2023-09-16,2026-12-02,,
+activity_daily activity_weekly activity_monthly video_daily,la_fpv,LostArmour,2026-12-04T08:06:15+00:00,2026-12-04T08:06:15+00:00,2026-12-04T08:37:00+00:00,2024-05-01,2026-12-03,947,Statistics response. Dashboard coverage includes zero-filled dates.
+activity_daily activity_weekly activity_monthly video_daily,la_lancet,LostArmour,2026-12-04T06:55:51+00:00,2026-12-04T06:55:51+00:00,2026-12-04T08:37:00+00:00,2024-05-01,2026-12-03,947,Statistics response. Dashboard coverage includes zero-filled dates.
+activity_daily activity_weekly activity_monthly video_daily,la_umpk,LostArmour,2026-12-04T07:05:16+00:00,2026-12-04T07:05:16+00:00,2026-12-04T08:37:00+00:00,2024-05-01,2026-12-03,947,Statistics response. Dashboard coverage includes zero-filled dates.
+activity_daily activity_weekly activity_monthly,ru_uav_losses,Petro Ivaniuk / GSUA,2026-12-04T08:45:58+00:00,2026-12-04T08:45:58+00:00,2026-12-04T08:47:32+00:00,2022-02-28,2026-12-02,1739,Pinned cumulative file. Daily differences.
+activity_daily activity_weekly activity_monthly,ru_artillery_losses,Petro Ivaniuk / GSUA,2026-12-04T08:45:58+00:00,2026-12-04T08:45:58+00:00,2026-12-04T08:47:32+00:00,2022-02-28,2026-12-02,1738,Pinned cumulative file. Daily differences.
+activity_daily activity_weekly activity_monthly,ru_tank_apc_losses,Petro Ivaniuk / GSUA,2026-12-04T08:45:58+00:00,2026-12-04T08:45:58+00:00,2026-12-04T08:47:32+00:00,2022-02-28,2026-12-02,1738,Pinned cumulative file. Daily differences.
+activity_daily activity_weekly activity_monthly,ru_vehicle_losses,Petro Ivaniuk / GSUA,2026-12-04T08:45:58+00:00,2026-12-04T08:45:58+00:00,2026-12-04T08:47:32+00:00,2022-04-30,2026-12-02,1678,Pinned cumulative file. Daily differences.
+video_daily,all tags published,LostArmour,2026-12-04T06:49:59+00:00,2026-12-04T08:06:15+00:00,2026-12-04T08:37:00+00:00,2024-05-01,2026-12-03,,First and last statistics requests.
+video_entries video_daily,collected episodes,LostArmour,2026-12-04,2026-12-04,2026-12-04T08:37:00+00:00,2024-05-01,2026-12-03,,Cards and map metadata. Partial coverage.
+daily weekly monthly ru_reports ru_periods ru_claims,RU personnel reports,Russian MoD,2026-12-03T12:07:55+00:00,2026-12-03T12:10:44+00:00,,2022-02-24,2026-12-03,,Telegram scan only. MAX and reprint times unavailable.
+daily weekly monthly ua_reports,UA personnel reports,GSUA and mirrors,2026-12-04,2026-12-04,,2022-02-28,2026-12-02,,Observation day. Report target dates with increments.
+area daily,occupied area,DeepStateMap.live,,,2026-12-04,2022-04-03,2026-10-22,,Archive label 2026-10-24. Individual retrieval times unavailable.
+manpower sources,strength and recruitment,Source bibliography,,,2026-12-08,2022-02,2026-11,,Compilation date only. Publication dates are in sources.
+authorized,national staffing,Legal texts,2026-12-15,2026-12-15,2026-12-15,2018-01-01,2026-09-28,,Effective dates of selected instruments.
+records groups names daily weekly monthly,KIA,UALosses,2026-08-01,2026-08-01,,,,,Dated snapshot. See snapshot_date on source records.
+records groups names daily weekly monthly,MIA,UALosses,2026-08-03,2026-08-03,,,,,Dated snapshot. See snapshot_date on source records.
+records groups names,KIA,LostArmour,2026-08-24,2026-08-24,,,,,Dated snapshot. See snapshot_date on source records.
+records groups names daily weekly monthly,MIA,LostArmour,2026-08-03,2026-08-03,,,,,Dated snapshot. See snapshot_date on source records.
+wartears names,KIA and MIA,WarTears,2026-08-12,2026-08-12,,,,,Dated snapshot. See snapshot_date on source records.
+daily weekly monthly records,missing date check,UALosses detail pages,2026-10-30T09:05:03.326870Z,2026-10-31T06:24:45.794177Z,2026-12-03,,,,"Partial follow-up. Time range of saved metadata, not a new roster."
