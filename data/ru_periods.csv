@@ -1,0 +1,171 @@
+﻿period_start,period_end,series,source,coverage,group_count,reported_numbers_sum,stated_min,stated_max,source_urls
+2023-08-25,2023-09-01,regular,telegram,early_report_scope_unverified,2,4160,0,4160,https://t.me/mod_russia/30019 https://t.me/mod_russia/30020
+2023-09-02,2023-09-09,regular,telegram,early_report_scope_unverified,3,5955,4629,,https://t.me/mod_russia/30274 https://t.me/mod_russia/30275
+2023-09-09,2023-09-16,regular,telegram,early_report_scope_unverified,3,4700,3944,,https://t.me/mod_russia/30528 https://t.me/mod_russia/30529
+2023-09-17,2023-09-23,regular,telegram,early_report_scope_unverified,2,4015,3139,,https://t.me/mod_russia/30740 https://t.me/mod_russia/30741
+2023-09-24,2023-09-29,regular,telegram,early_report_scope_unverified,3,3660,3415,,https://t.me/mod_russia/30955 https://t.me/mod_russia/30956
+2023-09-29,2023-10-06,regular,telegram,early_report_scope_unverified,3,3890,3660,,https://t.me/mod_russia/31205 https://t.me/mod_russia/31206
+2023-10-07,2023-10-13,regular,telegram,early_report_scope_unverified,3,4590,4594,,https://t.me/mod_russia/31436
+2023-10-14,2023-10-20,regular,telegram,early_report_scope_unverified,3,5830,5490,,https://t.me/mod_russia/31672 https://t.me/mod_russia/31673
+2023-10-21,2023-10-27,regular,telegram,early_report_scope_unverified,3,5585,5105,,https://t.me/mod_russia/31868 https://t.me/mod_russia/31869
+2023-10-28,2023-11-03,regular,telegram,early_report_scope_unverified,3,5435,4890,,https://t.me/mod_russia/32095 https://t.me/mod_russia/32096
+2023-11-04,2023-11-10,regular,telegram,early_report_scope_unverified,4,4825,3829,,https://t.me/mod_russia/32358 https://t.me/mod_russia/32359
+2023-11-11,2023-11-17,regular,telegram,early_report_scope_unverified,4,5115,5121,,https://t.me/mod_russia/32569
+2023-11-18,2023-11-24,regular,telegram,early_report_scope_unverified,4,4190,3354,,https://t.me/mod_russia/32804 https://t.me/mod_russia/32805
+2023-11-25,2023-12-02,regular,telegram,early_report_scope_unverified,4,4590,3829,,https://t.me/mod_russia/33112 https://t.me/mod_russia/33113
+2023-12-03,2023-12-08,regular,telegram,early_report_scope_unverified,4,4940,4334,,https://t.me/mod_russia/33335 https://t.me/mod_russia/33336
+2023-12-09,2023-12-15,regular,telegram,early_report_scope_unverified,4,4330,2608,,https://t.me/mod_russia/33580 https://t.me/mod_russia/33581
+2023-12-16,2023-12-22,regular,telegram,early_report_scope_unverified,4,4690,2638,,https://t.me/mod_russia/33880 https://t.me/mod_russia/33881
+2023-12-23,2023-12-29,regular,telegram,early_report_scope_unverified,4,4685,2618,,https://t.me/mod_russia/34108 https://t.me/mod_russia/34109
+2023-12-30,2024-01-05,regular,telegram,early_report_scope_unverified,5,4690,4119,,https://t.me/mod_russia/34360 https://t.me/mod_russia/34361
+2024-01-06,2024-01-12,regular,telegram,early_report_scope_unverified,4,4720,2372,,https://t.me/mod_russia/34606 https://t.me/mod_russia/34607
+2024-01-13,2024-01-19,regular,telegram,early_report_scope_unverified,4,5645,2442,,https://t.me/mod_russia/34823 https://t.me/mod_russia/34824
+2024-01-20,2024-01-26,regular,telegram,early_report_scope_unverified,4,5800,5060,,https://t.me/mod_russia/35037 https://t.me/mod_russia/35038
+2024-01-27,2024-02-03,regular,telegram,early_report_scope_unverified,4,6230,3383,,https://t.me/mod_russia/35305 https://t.me/mod_russia/35306
+2024-02-04,2024-02-10,regular,telegram,early_report_scope_unverified,4,6030,3374,,https://t.me/mod_russia/35530 https://t.me/mod_russia/35531
+2024-02-11,2024-02-16,regular,telegram,early_report_scope_unverified,4,5550,4494,,https://t.me/mod_russia/35698 https://t.me/mod_russia/35699
+2024-02-17,2024-02-23,regular,telegram,early_report_scope_unverified,4,7505,6314,,https://t.me/mod_russia/35953 https://t.me/mod_russia/35954
+2024-02-24,2024-03-01,regular,telegram,early_report_scope_unverified,4,7395,6484,,https://t.me/mod_russia/36185 https://t.me/mod_russia/36186
+2024-03-02,2024-03-08,regular,telegram,early_report_scope_unverified,4,7285,5669,,https://t.me/mod_russia/36420 https://t.me/mod_russia/36421
+2024-03-09,2024-03-15,regular,telegram,early_report_scope_unverified,4,6745,6751,,https://t.me/mod_russia/36650 https://t.me/mod_russia/36651
+2024-03-16,2024-03-22,regular,telegram,early_report_scope_unverified,4,5745,5349,,https://t.me/mod_russia/36902
+2024-03-23,2024-03-30,regular,telegram,early_report_scope_unverified,5,5770,5464,,https://t.me/mod_russia/37182 https://t.me/mod_russia/37183
+2024-03-31,2024-04-05,regular,telegram,early_report_scope_unverified,5,5075,4809,,https://t.me/mod_russia/37363 https://t.me/mod_russia/37364
+2024-04-06,2024-04-12,regular,telegram,early_report_scope_unverified,5,6685,6690,,https://t.me/mod_russia/37566 https://t.me/mod_russia/37567
+2024-04-13,2024-04-19,regular,telegram,early_report_scope_unverified,5,7225,6103,,https://t.me/mod_russia/37757 https://t.me/mod_russia/37758
+2024-04-20,2024-04-27,regular,telegram,early_report_scope_unverified,5,8280,6842,,https://t.me/mod_russia/38000 https://t.me/mod_russia/38001
+2024-04-28,2024-05-04,regular,telegram,early_report_scope_unverified,5,6665,4732,,https://t.me/mod_russia/38252 https://t.me/mod_russia/38253
+2024-05-05,2024-05-10,regular,telegram,group_partial,5,6460,4347,,https://t.me/mod_russia/38655 https://t.me/mod_russia/38656
+2024-05-11,2024-05-17,regular,telegram,group_complete,6,9565,0,9565,https://t.me/mod_russia/38841 https://t.me/mod_russia/38842
+2024-05-18,2024-05-24,regular,telegram,group_complete,6,11205,0,11205,https://t.me/mod_russia/39042 https://t.me/mod_russia/39043
+2024-05-25,2024-05-31,regular,telegram,group_complete,6,11225,0,11225,https://t.me/mod_russia/39276 https://t.me/mod_russia/39277
+2024-06-01,2024-06-07,regular,telegram,group_complete,6,11140,0,11140,https://t.me/mod_russia/39486 https://t.me/mod_russia/39487
+2024-06-08,2024-06-14,regular,telegram,group_complete,6,12795,0,12795,https://t.me/mod_russia/39737 https://t.me/mod_russia/39738
+2024-06-15,2024-06-21,regular,telegram,group_complete,6,13710,0,13710,https://t.me/mod_russia/40066 https://t.me/mod_russia/40067
+2024-06-22,2024-06-28,regular,telegram,group_complete,6,13820,0,13820,https://t.me/mod_russia/40400 https://t.me/mod_russia/40401
+2024-06-29,2024-07-05,regular,telegram,group_complete,6,13525,0,13525,https://t.me/mod_russia/40702 https://t.me/mod_russia/40703
+2024-07-06,2024-07-12,regular,telegram,group_complete,6,14070,0,14070,https://t.me/mod_russia/40975 https://t.me/mod_russia/40976
+2024-07-13,2024-07-19,regular,telegram,group_complete,6,13075,0,13075,https://t.me/mod_russia/41186 https://t.me/mod_russia/41187
+2024-07-20,2024-07-26,regular,telegram,group_complete,6,13825,0,13825,https://t.me/mod_russia/41415 https://t.me/mod_russia/41416
+2024-07-27,2024-08-02,regular,telegram,group_complete,6,13570,0,13570,https://t.me/mod_russia/41699 https://t.me/mod_russia/41700
+2024-08-03,2024-08-09,regular,telegram,group_complete,6,12980,0,12980,https://t.me/mod_russia/41958 https://t.me/mod_russia/41959
+2024-08-10,2024-08-16,regular,telegram,group_complete,6,14560,0,14560,https://t.me/mod_russia/42217 https://t.me/mod_russia/42218
+2024-08-17,2024-08-23,regular,telegram,group_complete,6,16155,0,16155,https://t.me/mod_russia/42508 https://t.me/mod_russia/42509
+2024-08-24,2024-08-30,regular,telegram,group_complete,6,16910,8292,,https://t.me/mod_russia/42775 https://t.me/mod_russia/42776
+2024-08-31,2024-09-06,regular,telegram,group_complete,6,16215,8077,,https://t.me/mod_russia/43039 https://t.me/mod_russia/43040
+2024-09-07,2024-09-13,regular,telegram,group_complete,6,16960,8462,,https://t.me/mod_russia/43343 https://t.me/mod_russia/43344
+2024-09-14,2024-09-20,regular,telegram,group_complete,6,16810,8602,,https://t.me/mod_russia/43588 https://t.me/mod_russia/43589
+2024-09-21,2024-09-27,regular,telegram,group_complete,6,16640,6252,,https://t.me/mod_russia/43864 https://t.me/mod_russia/43865
+2024-09-28,2024-10-04,regular,telegram,group_complete,6,16650,5932,,https://t.me/mod_russia/44117 https://t.me/mod_russia/44118
+2024-10-05,2024-10-11,regular,telegram,group_complete,6,14430,2091,,https://t.me/mod_russia/44390 https://t.me/mod_russia/44391
+2024-10-12,2024-10-18,regular,telegram,group_complete,6,15495,2746,,https://t.me/mod_russia/44645 https://t.me/mod_russia/44646
+2024-10-19,2024-10-25,regular,telegram,group_complete,6,15630,8132,,https://t.me/mod_russia/44919 https://t.me/mod_russia/44920
+2024-10-26,2024-11-01,regular,telegram,group_complete,6,17000,11823,,https://t.me/mod_russia/45223 https://t.me/mod_russia/45224
+2024-11-02,2024-11-08,regular,telegram,group_complete,6,14330,13044,,https://t.me/mod_russia/45479 https://t.me/mod_russia/45480
+2024-11-09,2024-11-15,regular,telegram,group_complete,6,15570,11388,,https://t.me/mod_russia/45730 https://t.me/mod_russia/45731
+2024-11-16,2024-11-22,regular,telegram,group_complete,6,13860,9738,,https://t.me/mod_russia/46011 https://t.me/mod_russia/46012
+2024-11-23,2024-11-29,regular,telegram,group_complete,6,12620,8853,,https://t.me/mod_russia/46329 https://t.me/mod_russia/46330
+2024-11-30,2024-12-06,regular,telegram,group_complete,6,13160,9568,,https://t.me/mod_russia/46557 https://t.me/mod_russia/46558
+2024-12-07,2024-12-13,regular,telegram,group_complete,6,12090,8523,,https://t.me/mod_russia/46806 https://t.me/mod_russia/46807
+2024-12-14,2024-12-20,regular,telegram,group_complete,6,13250,11599,,https://t.me/mod_russia/47096 https://t.me/mod_russia/47097
+2024-12-21,2024-12-27,regular,telegram,group_complete,6,12910,11319,,https://t.me/mod_russia/47343 https://t.me/mod_russia/47344
+2024-12-28,2025-01-03,regular,telegram,group_complete,6,12455,9559,,https://t.me/mod_russia/47569 https://t.me/mod_russia/47570
+2025-01-04,2025-01-10,regular,telegram,group_complete,6,13370,7443,,https://t.me/mod_russia/47767 https://t.me/mod_russia/47768
+2025-01-11,2025-01-17,regular,telegram,group_complete,6,12945,7443,,https://t.me/mod_russia/47980 https://t.me/mod_russia/47981
+2025-01-18,2025-01-24,regular,telegram,group_complete,6,12815,8839,,https://t.me/mod_russia/48193 https://t.me/mod_russia/48194
+2025-01-25,2025-01-31,regular,telegram,group_complete,6,11400,7759,,https://t.me/mod_russia/48416 https://t.me/mod_russia/48417
+2025-02-01,2025-02-07,regular,telegram,group_complete,6,10435,8930,,https://t.me/mod_russia/48649 https://t.me/mod_russia/48650
+2025-02-08,2025-02-14,regular,telegram,group_complete,6,10570,9250,,https://t.me/mod_russia/48887 https://t.me/mod_russia/48888
+2025-02-15,2025-02-21,regular,telegram,group_complete,6,9235,7875,,https://t.me/mod_russia/49156 https://t.me/mod_russia/49157
+2025-02-22,2025-02-28,regular,telegram,group_complete,6,8680,8686,,https://t.me/mod_russia/49494 https://t.me/mod_russia/49495
+2025-03-01,2025-03-07,regular,telegram,group_complete,6,10375,9805,,https://t.me/mod_russia/49735 https://t.me/mod_russia/49736
+2025-03-08,2025-03-14,regular,telegram,group_complete,6,10780,8970,,https://t.me/mod_russia/50083 https://t.me/mod_russia/50084
+2025-03-15,2025-03-21,regular,telegram,group_complete,6,10365,8755,,https://t.me/mod_russia/50403 https://t.me/mod_russia/50404
+2025-03-22,2025-03-28,regular,telegram,group_complete,6,10780,6559,,https://t.me/mod_russia/50650 https://t.me/mod_russia/50651
+2025-03-29,2025-04-04,regular,telegram,group_complete,6,9920,7950,,https://t.me/mod_russia/50893 https://t.me/mod_russia/50894
+2025-04-05,2025-04-11,regular,telegram,group_complete,6,10635,8555,,https://t.me/mod_russia/51169 https://t.me/mod_russia/51170
+2025-04-12,2025-04-18,regular,telegram,group_complete,6,10040,10046,,https://t.me/mod_russia/51438 https://t.me/mod_russia/51439
+2025-04-19,2025-04-25,regular,telegram,group_complete,6,8760,8766,,https://t.me/mod_russia/51741 https://t.me/mod_russia/51742
+2025-04-26,2025-05-02,regular,telegram,group_complete,6,9740,9746,,https://t.me/mod_russia/52033 https://t.me/mod_russia/52034
+2025-05-03,2025-05-09,regular,telegram,group_complete,6,9480,6470,,https://t.me/mod_russia/52449 https://t.me/mod_russia/52450
+2025-05-10,2025-05-16,regular,telegram,group_complete,6,8770,8395,,https://t.me/mod_russia/52737 https://t.me/mod_russia/52738
+2025-05-17,2025-05-23,regular,telegram,group_complete,6,8905,8911,,https://t.me/mod_russia/53014 https://t.me/mod_russia/53015
+2025-05-24,2025-05-30,regular,telegram,group_complete,6,9420,9426,,https://t.me/mod_russia/53291 https://t.me/mod_russia/53292
+2025-05-31,2025-06-06,regular,telegram,group_complete,6,10045,10051,,https://t.me/mod_russia/53489 https://t.me/mod_russia/53490
+2025-06-07,2025-06-13,regular,telegram,group_complete,6,9570,9576,,https://t.me/mod_russia/53734 https://t.me/mod_russia/53735
+2025-06-14,2025-06-20,regular,telegram,group_complete,6,9350,9356,,https://t.me/mod_russia/53946 https://t.me/mod_russia/53947
+2025-06-21,2025-06-27,regular,telegram,group_complete,6,9130,5840,,https://t.me/mod_russia/54201 https://t.me/mod_russia/54202
+2025-06-28,2025-07-04,regular,telegram,group_complete,6,9100,5925,,https://t.me/mod_russia/54370 https://t.me/mod_russia/54371
+2025-07-05,2025-07-11,regular,telegram,group_complete,6,8860,8335,,https://t.me/mod_russia/54592 https://t.me/mod_russia/54593
+2025-07-12,2025-07-18,regular,telegram,group_complete,6,8495,5525,,https://t.me/mod_russia/54783 https://t.me/mod_russia/54784
+2025-07-19,2025-07-25,regular,telegram,group_complete,6,8650,5680,,https://t.me/mod_russia/54975 https://t.me/mod_russia/54976
+2025-07-26,2025-08-01,regular,telegram,group_complete,6,8905,6035,,https://t.me/mod_russia/55185 https://t.me/mod_russia/55186
+2025-08-02,2025-08-08,regular,telegram,group_complete,6,8725,6005,,https://t.me/mod_russia/55356 https://t.me/mod_russia/55357
+2025-08-09,2025-08-15,regular,telegram,group_complete,6,9650,6915,,https://t.me/mod_russia/55592 https://t.me/mod_russia/55593
+2025-08-16,2025-08-22,regular,telegram,group_complete,6,9375,6540,,https://t.me/mod_russia/55784 https://t.me/mod_russia/55785
+2025-08-23,2025-08-29,regular,telegram,group_complete,6,8850,6120,,https://t.me/mod_russia/56026 https://t.me/mod_russia/56027
+2025-08-30,2025-09-05,regular,telegram,group_complete,6,9320,6355,,https://t.me/mod_russia/56316 https://t.me/mod_russia/56317
+2025-09-06,2025-09-12,regular,telegram,group_complete,6,9785,6420,,https://t.me/mod_russia/56503 https://t.me/mod_russia/56504
+2025-09-13,2025-09-19,regular,telegram,group_complete,6,10020,5063,,https://t.me/mod_russia/56759 https://t.me/mod_russia/56760
+2025-09-20,2025-09-26,regular,telegram,group_complete,6,10585,5283,,https://t.me/mod_russia/56995 https://t.me/mod_russia/56996
+2025-09-27,2025-10-03,regular,telegram,group_complete,6,10670,8524,,https://t.me/mod_russia/57222 https://t.me/mod_russia/57223
+2025-10-04,2025-10-10,regular,telegram,group_complete,6,9970,8414,,https://t.me/mod_russia/57434 https://t.me/mod_russia/57435
+2025-10-11,2025-10-17,regular,telegram,group_complete,6,10685,8909,,https://t.me/mod_russia/57625 https://t.me/mod_russia/57626
+2025-10-18,2025-10-24,regular,telegram,group_complete,6,10935,8964,,https://t.me/mod_russia/57832 https://t.me/mod_russia/57833
+2025-10-25,2025-10-31,regular,telegram,group_complete,6,10115,7774,,https://t.me/mod_russia/58034 https://t.me/mod_russia/58035
+2025-11-01,2025-11-07,regular,telegram,group_complete,6,9540,7394,,https://t.me/mod_russia/58251 https://t.me/mod_russia/58252
+2025-11-08,2025-11-14,regular,telegram,group_complete,6,8825,6669,,https://t.me/mod_russia/58476 https://t.me/mod_russia/58477
+2025-11-15,2025-11-21,regular,telegram,group_complete,6,9425,7089,,https://t.me/mod_russia/58696 https://t.me/mod_russia/58697
+2025-11-22,2025-11-28,regular,telegram,group_complete,6,9460,8044,,https://t.me/mod_russia/58927 https://t.me/mod_russia/58928
+2025-11-29,2025-12-05,regular,telegram,group_complete,6,9050,7444,,https://t.me/mod_russia/59135 https://t.me/mod_russia/59136
+2025-12-06,2025-12-12,regular,telegram,group_complete,6,9115,8810,,https://t.me/mod_russia/59343 https://t.me/mod_russia/59344
+2025-12-13,2025-12-19,regular,telegram,group_complete,6,9920,9555,,https://t.me/mod_russia/59582 https://t.me/mod_russia/59583
+2025-12-20,2025-12-26,regular,telegram,group_complete,6,9910,9550,,https://t.me/mod_russia/59782 https://t.me/mod_russia/59783
+2025-12-27,2026-01-02,regular,telegram,group_complete,6,9065,9071,,https://t.me/mod_russia/60023 https://t.me/mod_russia/60024
+2026-01-03,2026-01-09,regular,telegram,group_complete,6,8780,8460,,https://t.me/mod_russia/60191 https://t.me/mod_russia/60192
+2026-01-10,2026-01-16,regular,telegram,group_complete,6,8695,8330,,https://t.me/mod_russia/60342 https://t.me/mod_russia/60343
+2026-01-17,2026-01-23,regular,telegram,group_complete,6,8810,8480,,https://t.me/mod_russia/60552 https://t.me/mod_russia/60553
+2026-01-24,2026-01-30,regular,telegram,group_complete,6,8580,8270,,https://t.me/mod_russia/60737 https://t.me/mod_russia/60738
+2026-01-31,2026-02-06,regular,telegram,group_complete,6,9080,8755,,https://t.me/mod_russia/60929 https://t.me/mod_russia/60930
+2026-02-07,2026-02-13,regular,telegram,group_complete,6,8485,8210,,https://t.me/mod_russia/61132 https://t.me/mod_russia/61133
+2026-02-14,2026-02-20,regular,telegram,group_complete,6,8305,8080,,https://t.me/mod_russia/61347 https://t.me/mod_russia/61348
+2026-02-21,2026-02-27,regular,telegram_mirror,group_complete,6,8725,8375,,https://t.me/dvesti22/54735 https://t.me/dvesti22/54736
+2026-02-28,2026-03-06,regular,nashdonbass_reprint,group_complete,6,8800,8430,,http://nashdonbass.ru/archives/20656
+2026-03-07,2026-03-13,regular,nashdonbass_reprint,group_complete,6,9145,8655,,http://nashdonbass.ru/archives/20680
+2026-03-14,2026-03-20,regular,nashdonbass_reprint,group_complete,6,8440,8045,,http://nashdonbass.ru/archives/20712
+2026-03-21,2026-03-27,regular,nashdonbass_reprint,group_complete,6,8880,8575,,http://nashdonbass.ru/archives/20781
+2026-03-28,2026-04-03,regular,nashdonbass_reprint,group_complete,6,8840,8450,,http://nashdonbass.ru/archives/20825
+2026-04-04,2026-04-10,regular,nashdonbass_reprint,group_complete,6,8440,8080,,http://nashdonbass.ru/archives/20887
+2026-04-11,2026-04-17,regular,nashdonbass_reprint,group_complete,6,7260,7015,,http://nashdonbass.ru/archives/20933
+2026-04-18,2026-04-24,regular,nashdonbass_reprint,group_complete,6,8225,7905,,http://nashdonbass.ru/archives/20982
+2026-04-25,2026-05-01,regular,nashdonbass_reprint,group_complete,6,8010,7745,,http://nashdonbass.ru/archives/21017
+2026-05-02,2026-05-08,regular,telegram,group_complete,6,8400,8120,,https://t.me/mod_russia/63316 https://t.me/mod_russia/63317
+2026-05-09,2026-05-15,regular,nashdonbass_reprint,group_complete,6,6785,6791,,http://nashdonbass.ru/archives/21096
+2026-05-16,2026-05-22,regular,nashdonbass_reprint,group_complete,6,7830,7836,,http://nashdonbass.ru/archives/21149
+2026-05-23,2026-05-29,regular,nashdonbass_reprint,group_complete,6,8130,8136,,http://nashdonbass.ru/archives/21179
+2026-05-30,2026-06-05,regular,nashdonbass_reprint,group_complete,6,9355,9361,,http://nashdonbass.ru/archives/21256
+2026-06-06,2026-06-12,regular,nashdonbass_reprint,group_complete,6,9370,9376,,http://nashdonbass.ru/archives/21311
+2026-06-13,2026-06-19,regular,nashdonbass_reprint,group_complete,6,9525,9531,,http://nashdonbass.ru/archives/21367
+2026-06-20,2026-06-26,regular,nashdonbass_reprint,group_complete,6,10075,10081,,http://nashdonbass.ru/archives/21388
+2026-06-27,2026-07-03,regular,nashdonbass_reprint,group_complete,6,10105,8620,,http://nashdonbass.ru/archives/21433
+2026-07-04,2026-07-10,regular,soyz_svo,group_complete,6,9940,9946,,https://soyz-svo.ru/media/news/svodka-ministerstva-oborony-rossiyskoy-federatsii-o-khode-provedeniya-spesialnoy-voennoy-operatsii-/
+2026-07-11,2026-07-17,regular,nashdonbass_reprint,group_complete,6,10155,10160,,http://nashdonbass.ru/archives/21497
+2026-07-18,2026-07-24,regular,nashdonbass_reprint,group_complete,6,10165,8675,,http://nashdonbass.ru/archives/21537
+2026-07-25,2026-07-31,regular,nashdonbass_reprint,group_complete,6,9635,7804,,http://nashdonbass.ru/archives/21606
+2026-08-01,2026-08-07,regular,nashdonbass_reprint,group_complete,6,9600,7714,,http://nashdonbass.ru/archives/21643
+2026-08-08,2026-08-14,regular,signal_reprint,group_partial,3,4525,2932,,https://t.me/ssigny/185209
+2026-08-15,2026-08-21,regular,signal_reprint,group_partial,3,4700,3152,,https://t.me/ssigny/185785
+2026-08-22,2026-08-28,regular,listaj_reprint,group_complete,6,9610,9616,,https://listaj.ru/dumali-my-ne-pojdyom-na-etot-shag-udar-dronami-i-fabami-vs-rossii-primenyat-aviabomby-po-kievu-novosti-svo-voennye-svodki-interaktivnaya-karta-boevyh-dejstvij-na-ukraine-karta-svo-voenny/ https://listaj.ru/vks-rf-dali-nastoyashhuyu-volyu-udary-idut-odin-za-drugim-rossiya-primenila-iskander-1000-kiev-pridetsya-sdat-novosti-svo-voennye-svodki-interaktivnaya-karta-boevyh-dejstvij-na-ukrain/
+2026-08-29,2026-09-04,regular,signal_reprint,group_partial,3,4440,4443,,https://t.me/ssigny/187024
+2026-09-05,2026-09-11,regular,aftershock,group_complete,6,9480,9486,,https://aftershock.news/?q=node/1650763
+2026-09-12,2026-09-18,regular,aftershock,group_complete,6,9325,9331,,https://aftershock.news/?q=node/1652890
+2026-09-19,2026-09-25,regular,listaj_reprint,group_complete,6,9440,9145,,https://listaj.ru/etogo-vse-zhdali-chetyre-goda-rossiya-udarila-po-ukraine-po-nastoyashhemu-bolno-posle-zimy-front-zadohnyotsya-novosti-svo-voennye-svodki-interaktivnaya-karta-boevyh-dejstvij-na-ukraine-kar/
+2026-09-26,2026-10-02,regular,aftershock,group_complete,6,9955,9740,,https://aftershock.news/?q=node/1656781
+2026-10-03,2026-10-09,regular,listaj_reprint,group_complete,6,10135,9895,,https://listaj.ru/kreml-snyal-glavnoe-tabu-pererezanie-pupoviny-ukrainy-nachalos-tranzit-oruzhiya-nato-vstal-novosti-svo-voennye-svodki-interaktivnaya-karta-boevyh-dejstvij-na-ukraine-karta-svo-voennye/ https://listaj.ru/super-novost-prezident-vernul-surovikina-zadacha-snesti-mosty-v-kieve-novosti-svo-voennye-svodki-interaktivnaya-karta-boevyh-dejstvij-na-ukraine-karta-svo-voennye-novosti-udary-po-ukr/
+2026-10-10,2026-10-16,regular,listaj_reprint,group_complete,6,9055,8819,,https://listaj.ru/a-vot-ochen-interesnoe-zayavlenie-tektonicheskij-sdvig-v-poziczii-podolyaka-putin-postavil-tochku-po-severnym-territoriyam-ukrainy-novosti-svo-voennye-svodki-interaktivnaya-karta-boev/ https://listaj.ru/potryasayushhie-novosti-dobropole-nashe-harkovskij-kotyol-shlopnulsya-2-tysyachi-vsu-unichtozheny-vzyaty-alekseevo-druzhkovka-novopavlovka-i-novoandreevka-novosti-svo-voennye-svodki-int/
+2026-10-17,2026-10-23,regular,signal_reprint,group_partial,3,4340,4343,,https://t.me/ssigny/191138
+2026-10-24,2026-10-30,regular,aftershock,group_complete,6,8310,8110,,https://aftershock.news/?q=node/1664220
+2026-10-31,2026-11-06,regular,aftershock,group_complete,6,7920,7755,,https://aftershock.news/?q=node/1666000
+2026-11-07,2026-11-13,regular,aftershock,group_complete,6,8350,8125,,https://aftershock.news/?q=node/1667909
+2026-11-14,2026-11-20,regular,aftershock,group_complete,6,7675,7535,,https://aftershock.news/?q=node/1670066
+2026-11-21,2026-11-27,regular,aftershock,group_complete,6,7715,7575,,https://aftershock.news/?q=node/1672054

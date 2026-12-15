@@ -1,0 +1,340 @@
+{
+  "sources": {
+    "description": "Bibliography for manpower observations",
+    "group": "series",
+    "rows": 47,
+    "fields": {
+      "source_id": "string",
+      "publication_date": "string",
+      "author_or_organization": "string",
+      "title": "string",
+      "source_url": "string"
+    },
+    "csv_sha256": "c4e76572ff925713bff0d1a39624f564e48bb23718f9df61770b072f76cee7f7",
+    "parquet_sha256": "fef80d36f1d8438867755ea2626fa071afae8e069782d380ae18b2b708dde300"
+  },
+  "manpower": {
+    "description": "Strength, front-line personnel, recruitment and related observations",
+    "group": "series",
+    "rows": 123,
+    "fields": {
+      "observation_id": "string",
+      "country": "string",
+      "series": "string",
+      "role": "string",
+      "metric": "string",
+      "scope": "string",
+      "unit": "string",
+      "period_start": "string",
+      "period_end": "string",
+      "aggregation": "string",
+      "value": "double",
+      "lower_bound": "double",
+      "upper_bound": "double",
+      "value_type": "string",
+      "monthly_equivalent": "double",
+      "monthly_low": "double",
+      "monthly_high": "double",
+      "source_id": "string",
+      "note_ja": "string"
+    },
+    "csv_sha256": "37de18bf5db0e6772e17f12696295d5fce49e880054bb0d80d6a5c04a76dc324",
+    "parquet_sha256": "2e2fa80183fff041e5f9a2983302d7afb17ad33c136ef863f67ad81ef6592a53"
+  },
+  "authorized": {
+    "description": "National authorized posts, selected legal acts",
+    "group": "series",
+    "rows": 9,
+    "fields": {
+      "country": "string",
+      "act": "string",
+      "adopted": "date32[day]",
+      "effective": "date32[day]",
+      "total_posts": "int64",
+      "military_posts": "int64",
+      "basis": "string",
+      "source_url": "string"
+    },
+    "csv_sha256": "150ada7d00d0187c02af9568c2d7dd29bd19bf2a341685e6dfc93ef5a0ca9f37",
+    "parquet_sha256": "f084081362c869eccbab6ec10d4c52bf758ed20753175df32e94b1bc0af8bcdb"
+  },
+  "daily": {
+    "description": "National calendar with both claims, combat contacts, area and dated UALosses records",
+    "group": "series",
+    "rows": 1744,
+    "fields": {
+      "date": "date32[day]",
+      "ua_claim_ru_increment": "int64",
+      "ru_claim_ua_sum": "int64",
+      "contacts": "int64",
+      "attacks_repelled": "int64",
+      "occupied_km2": "double",
+      "change_km2": "double",
+      "ual_deaths": "int64",
+      "ual_missing": "int64",
+      "missing_direct": "int64",
+      "missing_linked": "int64"
+    },
+    "csv_sha256": "6249298e5fdf4d7a169277ed5931278cd1d3b9f9aabbda1979ff34e6d28fafae",
+    "parquet_sha256": "b3f7f2865a570e2f37182d6eb472c33be1414460697946f889da09a721935fd0"
+  },
+  "area": {
+    "description": "DeepStateMap.live occupied-class area inside a fixed land mask, km\u00b2",
+    "group": "series",
+    "rows": 1536,
+    "fields": {
+      "date": "date32[day]",
+      "occupied_km2": "double",
+      "file_id": "string"
+    },
+    "csv_sha256": "0be627d6b2ec0ac00e63a910c638718b5b653e763932c0a7107232db0fc0c162",
+    "parquet_sha256": "506e96c8a1c4b10044dc0bced9314e622bb00bc5b2dfdc74e16f08ba0b467539"
+  },
+  "contacts": {
+    "description": "Ukrainian General Staff reports, one selected observation per day",
+    "group": "series",
+    "rows": 1744,
+    "fields": {
+      "date": "date32[day]",
+      "metric_type": "string",
+      "basis": "string",
+      "engagements_total": "int64",
+      "attacks_repelled": "int64",
+      "qualifier": "string",
+      "source": "string",
+      "source_url": "string"
+    },
+    "csv_sha256": "0c8e20740160618bbd5ef24a0a5c5d30e251a1f00d21e9d17816a67dc08c360d",
+    "parquet_sha256": "fdef73952021c51b0ff601fe1a0660da01a4aa4580a41f17b85f2cc31a7c9d56"
+  },
+  "sectors": {
+    "description": "Reported combat contacts by sector and date",
+    "group": "series",
+    "rows": 8813,
+    "fields": {
+      "date": "date32[day]",
+      "basis": "string",
+      "sector_uk": "string",
+      "engagements": "int64",
+      "qualifier": "string",
+      "source": "string",
+      "source_url": "string"
+    },
+    "csv_sha256": "a900547db20f5156d69147b46cb99dd634355b7fc9c17eb30761a5edfc00a634",
+    "parquet_sha256": "f35de025772a544c6d5818640fd240226e45c0eec48e24aa2ab4bc67382e53a6"
+  },
+  "ua_reports": {
+    "description": "Ukraine reporting Russian personnel losses",
+    "group": "series",
+    "rows": 1744,
+    "fields": {
+      "target_date": "date32[day]",
+      "report_date": "date32[day]",
+      "personnel_increment": "int64",
+      "increment_basis": "string",
+      "increment_source_url": "string",
+      "cumulative_reported_mirror": "int64",
+      "cumulative_source_url": "string",
+      "official_cumulative_checked": "int64",
+      "official_cumulative_source_url": "string"
+    },
+    "csv_sha256": "548234c25060d8923121b799bb5064907721e362fae021ebb33364d4986cb1cb",
+    "parquet_sha256": "8bde27b7e1a883c341b30611a66a05880fc47388ab68ec142e7c3ea2be5aa337"
+  },
+  "ru_reports": {
+    "description": "Russia reporting Ukrainian personnel losses",
+    "group": "series",
+    "rows": 1744,
+    "fields": {
+      "date": "date32[day]",
+      "coverage": "string",
+      "source": "string",
+      "group_count": "int64",
+      "reported_numbers_sum": "int64",
+      "stated_min": "int64",
+      "stated_max": "int64",
+      "source_urls": "string",
+      "covering_official_period_urls": "string"
+    },
+    "csv_sha256": "143a79cd4968e6609528fc341b254c8814360ef3201dc54b3924c439453e628b",
+    "parquet_sha256": "2eb45184f2a763e849c84bafc907df76a5e62dd6aae79924353585a1f88b7fbb"
+  },
+  "ru_periods": {
+    "description": "Russian multi-day releases, overlapping daily reports",
+    "group": "series",
+    "rows": 170,
+    "fields": {
+      "period_start": "date32[day]",
+      "period_end": "date32[day]",
+      "series": "string",
+      "source": "string",
+      "coverage": "string",
+      "group_count": "int64",
+      "reported_numbers_sum": "int64",
+      "stated_min": "int64",
+      "stated_max": "int64",
+      "source_urls": "string"
+    },
+    "csv_sha256": "a1f1d4cd93f28246c31d38bffc8d9241c8b8fe0b48d1d8ac26d291bcd4272269",
+    "parquet_sha256": "f3fd389e9e7e0772a3de4cb3227063a7f7888e0e253081821ec68502d285e9c1"
+  },
+  "ru_claims": {
+    "description": "Individual verbal claims as coded values before period selection",
+    "group": "series",
+    "rows": 11212,
+    "fields": {
+      "report_start": "date32[day]",
+      "report_end": "date32[day]",
+      "claim_start": "date32[day]",
+      "claim_end": "date32[day]",
+      "series": "string",
+      "reported_group_ru": "string",
+      "category": "string",
+      "qualifier": "string",
+      "value_personnel": "int64",
+      "source": "string",
+      "source_url": "string",
+      "included_in_report": "int64"
+    },
+    "csv_sha256": "7b1b50cd5b37fee953649b3b7f187bb7f482feaa684d5581b528ccf93fc0e5ae",
+    "parquet_sha256": "a5646190017ddb9a11207976a4fb9dea5af4ffe15962a2e02ff0bd1e2fbdd06c"
+  },
+  "weekly": {
+    "description": "Observed subtotals with day coverage, weekly",
+    "group": "series",
+    "rows": 250,
+    "fields": {
+      "period_start": "date32[day]",
+      "period_end": "date32[day]",
+      "days": "int64",
+      "ru_claim_ua_sum": "int64",
+      "ru_daily_days": "int64",
+      "ru_period_days": "int64",
+      "ua_claim_ru_subtotal": "int64",
+      "ua_days": "int64",
+      "contacts_subtotal": "int64",
+      "contacts_days": "int64",
+      "ual_deaths_subtotal": "int64",
+      "ual_deaths_days": "int64",
+      "ual_missing_subtotal": "int64",
+      "ual_missing_days": "int64"
+    },
+    "csv_sha256": "fab7f3083b2acf1a8d959e331e1c440b73ab9f0363c5769e5aa870f196911b91",
+    "parquet_sha256": "23432fede49bae06df083e51386189de9414d6763a4ffd6538bc22799ad3dfbe"
+  },
+  "monthly": {
+    "description": "Observed subtotals with day coverage, monthly",
+    "group": "series",
+    "rows": 59,
+    "fields": {
+      "period_start": "date32[day]",
+      "period_end": "date32[day]",
+      "days": "int64",
+      "ru_claim_ua_sum": "int64",
+      "ru_daily_days": "int64",
+      "ru_period_days": "int64",
+      "ua_claim_ru_subtotal": "int64",
+      "ua_days": "int64",
+      "contacts_subtotal": "int64",
+      "contacts_days": "int64",
+      "ual_deaths_subtotal": "int64",
+      "ual_deaths_days": "int64",
+      "ual_missing_subtotal": "int64",
+      "ual_missing_days": "int64"
+    },
+    "csv_sha256": "f3dd754430aaa1eb2c8ecd40b09d8872ac62f16664e1980e6dd0070716269d57",
+    "parquet_sha256": "96c2ea621c04186a2755660e893c3fa391022141850d1b4755724b084d44bc29"
+  },
+  "video_entries": {
+    "description": "LostArmour listed episodes, metadata only",
+    "group": "series",
+    "rows": 14203,
+    "fields": {
+      "entry_id": "string",
+      "date": "date32[day]",
+      "tag": "string",
+      "collection": "string"
+    },
+    "csv_sha256": "599bf4da003671be508fd256916e3a57e05b8f627e36fbc31b42fd36f40b54eb",
+    "parquet_sha256": "21363cab34a596bab3aeb3a8cfa31506825129f8ffa120efcff75af9f0bc5c19"
+  },
+  "video_daily": {
+    "description": "LostArmour site series and collected episode counts by tag",
+    "group": "series",
+    "rows": 4269,
+    "fields": {
+      "date": "date32[day]",
+      "tag": "string",
+      "published": "int64",
+      "collected": "int64"
+    },
+    "csv_sha256": "9861d60a72a277c2d8edb8be58309cd28bae9179d209db421e51f68ff389d8d0",
+    "parquet_sha256": "280fd6e96769bcf8b33841aadfb358c3e1facedd0a59f4dff26153a2dedcac54"
+  },
+  "groups": {
+    "description": "Probabilistic linkage groups for UALosses and LostArmour",
+    "group": "roster",
+    "rows": 225487,
+    "fields": {
+      "group_id": "string",
+      "status": "string",
+      "link_class": "string",
+      "n_records": "int64",
+      "ua_kia": "int64",
+      "ua_mia": "int64",
+      "la_kia": "int64",
+      "la_mia": "int64",
+      "name_conflict": "int64",
+      "dob_conflict": "int64",
+      "death_date_conflict": "int64"
+    },
+    "csv_sha256": "5cf11b9ba865d355a28e18a9cad3da2b022ff63228ca727be3a09fce469f1502",
+    "parquet_sha256": "3e84c5b989b1fda89941205d4332366f522605ff976fbfd81fd5f128103f2833"
+  },
+  "records": {
+    "description": "Source listings, status as recorded and date selection",
+    "group": "roster",
+    "rows": 399001,
+    "fields": {
+      "record_id": "string",
+      "group_id": "string",
+      "source": "string",
+      "status": "string",
+      "snapshot_date": "date32[day]",
+      "death_date": "date32[day]",
+      "death_date_semantics": "string",
+      "missing_or_publication": "date32[day]",
+      "published_on": "date32[day]",
+      "ual_series_date": "date32[day]",
+      "ual_basis": "string"
+    },
+    "csv_sha256": "8e9e2946795d51bee685d08a03c740c0ad4d2736d63e5b3d4a720824eb625ef8",
+    "parquet_sha256": "0ed07932117e01ce59b14e00a5eabae812253b65a1db2db6f29184fac92a811b"
+  },
+  "wartears": {
+    "description": "WarTears listings tagged killed or missing, unlinked",
+    "group": "roster",
+    "rows": 56991,
+    "fields": {
+      "record_id": "string",
+      "source": "string",
+      "status": "string",
+      "also_missing": "int64",
+      "snapshot_date": "date32[day]"
+    },
+    "csv_sha256": "8f5276b128420c015c3e6b573ee129fa547c1f019e4e49b6ef365d51592d3ca4",
+    "parquet_sha256": "4fd323c9e95637270db29cb5acc498a0e7610cbe3a75c9088ba798bf93f58bc7"
+  },
+  "names": {
+    "description": "Source-specific listed names, joined on record_id",
+    "group": "names",
+    "rows": 455992,
+    "fields": {
+      "record_id": "string",
+      "source": "string",
+      "listed_name": "string"
+    },
+    "csv_sha256": "186b30f05b9884adc7a126a069c59a801d6c1060787c70c2c0d7219edb50830e",
+    "parquet_sha256": "61d55b8178123a377226dc39e31f3809666bd14542408c206e1affe3c8a0bf01"
+  }
+}

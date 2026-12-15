@@ -1,0 +1,124 @@
+﻿observation_id,country,series,role,metric,scope,unit,period_start,period_end,aggregation,value,lower_bound,upper_bound,value_type,monthly_equivalent,monthly_low,monthly_high,source_id,note_ja
+ADD061,UA,UA_total,core,UA_total,Active Armed Forces prior to invasion,persons,2022-02,2022-02,pre_invasion,200000.0,,,approximate,,,,CIAARCH,戦前概数。2022年2月末の動員後兵力ではない。
+ADD062,UA,UA_total,proxy,UA_total,Armed Forces including Territorial Defence,persons,2022-02,2022-03,point_in_period,450000.0,,,approximate,,,,KP25,動員後数日間の論文推計。実測ではない。
+ADD063,UA,UA_total,core,UA_total,Armed Forces excluding NG and Border Guard,persons,2022-07,2022-07,reported_level,700000.0,,,approximate,,,,KP25,2022-07-08レズニコフ国防相発言。
+ADD064,UA,UA_total,core,UA_total,Armed Forces,persons,2022-09,2022-09,reported_level,700000.0,,,approximate,,,,KP25,
+ADD065,UA,UA_total,core,UA_total,Armed Forces,persons,2023-01,2023-01,reported_level,683000.0,,,approximate,,,,KP25,論文のTable 6。
+ADD066,UA,UA_total,core,UA_total,Ukrainian army,persons,2024-01,2024-01,reported_level,880000.0,,,approximate,,,,ZEL24,大統領発言。
+ADD067,UA,UA_total,core,UA_total,Military strength nationwide,persons,2024-10,2024-10,reported_level,800000.0,,,approximate,,,,BROOK24,軍全体の概算。
+ADD068,UA,UA_total,core,UA_total,Ukrainian army,persons,2025-01,2025-01,reported_level,880000.0,,,approximate,,,,ZELJAN25,
+ADD069,UA,UA_total,core,UA_total,Ukrainian Armed Forces,persons,2026-10,2026-10,reported_level,,880000.0,900000.0,range,,,,CEPA26,
+ADD070,UA,UA_front,proxy,UA_front,Frontline numbers inferred from 500k minus 150k,persons,2024-10,2024-10,reported_level,350000.0,,,approximate,,,,BROOK24,原文の差を用いた概算。
+ADD071,UA,UA_front,proxy,UA_front,Troops near front since 2024,persons,2024,2024,reported_level,300000.0,,,approximate,,,,CFR25,年内の時点未特定。Brookingsなどに依存。
+ADD072,RU,RU_front,proxy,RU_front,Deployed along front (offensive and defensive capabilities),persons,2025-01,2025-01,reported_level,500000.0,,,approximate,,,,CFR25,直接交戦要員とは同義ではない。
+ADD073,RU,RU_theater,core,RU_theater,Personnel deployed in full-scale invasion,persons,2022-02,2022-02,reported_level,190000.0,,,approximate,,,,SWP24,OSW15万人とは異なる推計範囲。
+ADD074,RU,RU_theater,core,RU_theater,Russian force in Ukraine,persons,2023-06,2023-06,reported_level,410000.0,,,approximate,,,,RUSI24,
+ADD075,RU,RU_theater,core,RU_theater,Operational Group of Forces in occupied territories,persons,2024-01,2024-01,reported_level,470000.0,,,approximate,,,,RUSI24,Chatham Houseの46–47万人と概ね同じ推計。
+ADD076,RU,RU_theater,core,RU_theater,Russian combat zone (likely includes Russian border areas),persons,2023-12,2023-12,reported_level,617000.0,,,approximate,,,,ISW24MAY,プーチン発言。国境周辺を含む可能性。
+ADD077,RU,RU_theater,core,RU_theater,Russian personnel in occupied Ukraine,persons,2024-05,2024-05,reported_level,,510000.0,515000.0,range,,,,ISW24MAY,パヴリュク発言。
+ADD078,RU,RU_theater,core,RU_theater,Russian troops in Ukraine,persons,2024-10,2024-10,reported_level,500000.0,,,approximate,,,,BROOK24,直接前線兵力ではない。
+ADD079,RU,RU_theater,proxy,RU_theater,In/near Ukraine incl recoverable wounded and training,persons,2024-12,2024-12,reported_level,,,617000.0,upper_bound,,,,IISS25,上限。復帰可能な負傷者と訓練中を含む。
+ADD080,RU,RU_theater,core,RU_theater,Russian troops on territory of Ukraine,persons,2025-01,2025-01,reported_level,600000.0,,,approximate,,,,ZELJAN25,ウクライナ大統領発言。
+ADD081,RU,RU_theater,core,RU_theater,Russian force grouping fighting Ukraine,persons,2025-01,2025-01,reported_level,603000.0,,,approximate,,,,ISW25APR,シルスキーによる1月1日数値。
+ADD082,RU,RU_theater,core,RU_theater,Russian soldiers operating against Ukraine,persons,2025-03,2025-03,reported_level,620000.0,,,approximate,,,,ISW25APR,3月3日スキビツキー発言。
+ADD083,RU,RU_theater,core,RU_theater,Russian military personnel fighting Ukraine,persons,2025-04,2025-04,reported_level,623000.0,,,approximate,,,,ISW25APR,シルスキー発言。
+ADD084,RU,RU_theater,core,RU_theater,Russian soldiers operating against Ukraine,persons,2024-11,2024-11,reported_level,580000.0,,,approximate,,,,ISW25APR,2025年3月のGURによる回顧推計。
+ADD085,RU,RU_contract,core,RU_contract,Contract soldiers recruited (official),persons,2023-01,2023-10,period_total,305000.0,,,approximate,30500.0,,,SWP24,10カ月平均に換算。再契約等の可能性。
+ADD086,RU,RU_contract,core,RU_contract,Contract soldiers recruited (official),persons,2024-01,2024-03,period_total,100000.0,,,approximate,33333.333333333336,,,SWP24,政府発表。
+ADD087,RU,RU_contract,proxy,RU_contract,Federal signing bonus payments,payments,2024-04,2024-06,period_total,92900.0,,,approximate,30966.666666666668,,,KLU24H1,連邦一時金支払件数であり契約締結月とは異なる。
+ADD088,RU,RU_contract,proxy,RU_contract,Federal signing bonus payments,payments,2024-01,2024-06,period_total,166000.0,,,approximate,27666.666666666668,,,KLU24H1,丸め値。Q1/Q2と重複。
+ADD089,RU,RU_contract,core,RU_contract,Contracts signed (Medvedev),contracts,2024-01,2024-12,period_total,450000.0,,,approximate,37500.0,,,REUTERS25,義勇部隊4万人超は別。既存兵の転換を含む可能性。
+ADD090,RU,RU_contract,context,RU_contract,Official cumulative contracted soldiers and volunteers by Dec 19,persons,2023-01,2023-12,partial_year_cumulative,490000.0,,,approximate,,,,TUFTS23,12月19日時点。再契約や義勇兵を含み、独立推計と比較不可。
+ADD091,RU,RU_contract,proxy,RU_contract,Contract soldiers and associated PMCs (rough range over previous 2 years),persons/month,2024-02,2026-02,monthly_rate,,30000.0,40000.0,range,,30000.0,40000.0,CARNEGIE26,広い期間の概況。月別実績ではない。
+ADD092,UA,UA_front,context,UA_front,Personnel directly involved in war / frontline (tense ambiguous),persons,2024-02,2024-02,reported_level,,200000.0,300000.0,range,,,,POD24,同時点の配置人数ではない可能性。
+ADD093,UA,UA_front,proxy,UA_front,Troops near front since 2024,persons,2025-01,2025-01,reported_level,300000.0,,,approximate,,,,CFR25,2025年1月報告の2024年以降の概況。独立観測として重複計上しない。
+MP001,RU,RU_theater,core,theater_strength,Russian invading contingent,persons,2022-02,2022-02,point_in_period,150000.0,,,approximate,,,,OSW25,
+MP002,UA,,,awol_cases,registered unauthorized absence proceedings,cases,2022-02,2025-11,cumulative_total,255000.0,,,approximate,,,,OSW26A,検察登録件数、重複人物の可能性。
+MP003,UA,,,desertion_cases,registered desertion cases,cases,2022-02,2025-11,cumulative_total,56200.0,,,approximate,,,,OSW26A,検察登録件数、人数とは異なる。
+MP004,UA,UA_total,context,defence_forces_strength,DFU (all defence forces),persons,2022-06,2022-08,point_in_period,1000000.0,,,approximate,,,,OSW25,夏までに100万人。本文はarmed forcesと記すが段落全体はDFU。
+MP005,RU,RU_contract,context,mobilization,partial mobilization,persons,2022-09,2022-11,period_total,300000.0,,,reported_official,,,,CHATHAM24,部分動員の公表規模。
+MP006,RU,RU_theater,core,theater_strength,Russian contingent in Ukraine,persons,2023,2023,point_in_period,400000.0,,,approximate,,,,OSW25,年内の到達水準。年平均ではない。
+MP007,UA,UA_total,context,defence_forces_strength,DFU (all defence forces),persons,2023,2023,point_in_period,1050000.0,,,approximate,,,,OSW25,2023年に到達した公式水準。年平均ではない。
+MP008,RU,RU_contract,context,recruitment,new soldiers / volunteers,persons,2023-01,2023-12,period_total,,300000.0,,lower_bound,,,,CHATHAM24,"推計。月平均は25,000以上。"
+MP009,RU,RU_theater,core,theater_strength,Russian soldiers in Ukraine,persons,2023-01,2023-01,point_in_period,360000.0,,,approximate,,,,CHATHAM24,
+MP010,RU,RU_theater,proxy,theater_strength_payroll_proxy,mobilized + contract salary top-up recipients,persons,2023-01,2023-12,period_mean,523548.0,,,estimated,,,,KLU_STOCK,2023年は契約兵が4～12月平均で他年と厳密に一致しない。
+MP011,RU,,,contract_strength_payroll_proxy,contract soldiers receiving monthly top-up,persons,2023-04,2023-12,period_mean,230407.0,,,estimated,,,,KLU_STOCK,受給者数。実働展開人数とは差があり得る。
+MP012,UA,UA_mobilization,core,mobilization,monthly conscription (NYT implied winter rate),persons/month,2023-12,2024-02,monthly_rate,,10000.0,15000.0,range,,10000.0,15000.0,NYT24,5月以降の最大3万人が冬の2～3倍との記述を逆算。確定値ではない。
+MP013,RU,RU_theater,core,theater_strength,Russian contingent in Ukraine,persons,2024,2024,point_in_period,600000.0,,,approximate,,,,OSW25,年内の到達水準。年平均ではない。
+MP014,UA,UA_mobilization,context,mobilization,new conscripts,persons/month,2024,2024,peak_monthly_rate,30000.0,,,reported_official,30000.0,,,ZEL25,インタビュー2025-02-11。年平均ではない。
+MP015,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2024-01,2024-03,period_total,73366.0,,,estimated,24455.333333333332,,,KLU_FED,連邦支給件数。契約日とはずれ得る。
+MP016,RU,,,contract_strength_payroll_proxy,contract soldiers receiving monthly top-up,persons,2024-01,2024-12,period_mean,420811.0,,,estimated,,,,KLU_STOCK,受給者数。実働展開人数とは差があり得る。
+MP017,RU,,,mobilized_strength_payroll_proxy,mobilized soldiers receiving monthly top-up,persons,2024-01,2024-12,period_mean,246303.0,,,estimated,,,,KLU_STOCK,契約転換による減少を含む。
+MP018,RU,RU_contract,core,recruitment,new contract soldiers,persons/month,2024-01,2024-03,monthly_rate,30000.0,,,approximate,30000.0,,,CHATHAM24,年初の概数。3月はearlyの暫定的な範囲指定。
+MP019,RU,RU_contract,core,recruitment,Russian armed forces recruitment,persons,2024-01,2024-12,period_total,450000.0,,,reported_official,37500.0,,,CRS26,"ロシア公式発表の引用。月平均37,500。"
+MP020,RU,RU_theater,core,theater_strength,Russian soldiers in Ukraine,persons,2024-01,2024-01,point_in_period,,460000.0,470000.0,range,,,,CHATHAM24,
+MP021,RU,RU_theater,proxy,theater_strength_payroll_proxy,mobilized + contract salary top-up recipients,persons,2024-01,2024-12,period_mean,667114.0,,,estimated,,,,KLU_STOCK,給与上乗せ受給者から推計した年平均。
+MP022,UA,,,awol_desertion_cases,criminal proceedings (AWOL and desertion),cases,2024-01,2024-12,period_total,89500.0,,,approximate,,,,OSW25,事件・手続数であり人数ではない。
+MP023,UA,,,desertion_estimate,deserters in 2024 (unofficial military sources),persons,2024-01,2024-12,period_total,,100000.0,150000.0,range,,,,OSW25,非公式推計。定義・重複の可能性に注意。
+MP024,UA,UA_mobilization,core,mobilization,conscripted into armed forces,persons,2024-01,2024-12,period_total,200000.0,,,approximate,16666.666666666668,,,OSW25,"ウクライナ・欧米推計。月平均換算は約16,667。"
+MP025,UA,UA_total,core,armed_forces_strength,UAF (armed forces),persons,2024-04,2024-06,point_in_period,700000.0,,,approximate,,,,USEUCOM24,本文p.25、脚注116。四半期中の推計、平均とは明記なし。
+MP026,UA,UA_front,core,frontline_strength,UAF personnel located on front line,persons,2024-04,2024-06,point_in_period,300000.0,,,approximate,,,,USEUCOM24,本文p.25、脚注116。前線配置と直接戦闘は厳密には同義でない。
+MP027,UA,UA_mobilization,core,mobilization,new conscripts,persons/month,2024-05,2024-07,monthly_rate,,,30000.0,upper_bound,,,30000.0,NYT24,最大値。NYT独立確認なし。
+MP028,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2024-10,2024-10,monthly_total,41000.0,,,estimated,41000.0,,,KLU_NOV,本文に明示された月別値。
+MP029,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2025-01,2025-03,period_total,89601.0,,,estimated,29867.0,,,KLU_FED,連邦支給件数。契約日とはずれ得る。
+MP030,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2025-01,2025-12,period_total,364000.0,,,estimated,30333.333333333332,,,KLU_FED,連邦支給数。
+MP031,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2025-01,2025-09,cumulative_total,262700.0,,,estimated,29188.88888888889,,,KLU_NOV,連邦支給件数。地方推計とは別。
+MP032,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2025-01,2025-11,cumulative_total,371000.0,,,estimated,33727.27272727273,,,KLU_DEC,公表時点の累計。月別値や過去の公表値と丸め・改訂により一致しないことがある。
+MP033,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2025-01,2025-10,cumulative_total,335000.0,,,estimated,33500.0,,,KLU_NOV,公表時点の累計。月別値や過去の公表値と丸め・改訂により一致しないことがある。
+MP034,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2025-01,2025-08,cumulative_total,260000.0,,,estimated,32500.0,,,KLU_SEP,9月公表時点推計。後日改訂あり得る。
+MP035,RU,,,contract_strength_payroll_proxy,contract soldiers receiving monthly top-up,persons,2025-01,2025-12,period_mean,554883.0,,,estimated,,,,KLU_STOCK,受給者数。実働展開人数とは差があり得る。
+MP036,RU,,,mobilized_strength_payroll_proxy,mobilized soldiers receiving monthly top-up,persons,2025-01,2025-12,period_mean,168594.0,,,estimated,,,,KLU_STOCK,契約転換による減少を含む。
+MP037,RU,RU_contract,core,recruitment,Russian armed forces recruitment,persons,2025-01,2025-12,period_total,417000.0,,,reported_official,34750.0,,,CRS26,OSW26と同一公式値の別引用。独立した観測ではない。
+MP038,RU,RU_contract,core,recruitment,contract soldier enlistments,persons,2025-01,2025-12,period_total,417000.0,,,reported_official,34750.0,,,OSW26,"ロシア側公式発表を引用。月平均34,750。"
+MP039,RU,RU_theater,proxy,theater_strength_payroll_proxy,mobilized + contract salary top-up recipients,persons,2025-01,2025-12,period_mean,723477.0,,,estimated,,,,KLU_STOCK,給与上乗せ受給者から推計した年平均。
+MP040,UA,,,awol_cases,criminal proceedings for unauthorized absence,cases,2025-01,2025-10,period_total,,162000.0,,lower_bound,,,,OSW26A,16.2万件超。
+MP041,UA,,,return_to_service,individuals using return provision,persons,2025-01,2025-08,period_total,,29000.0,,lower_bound,,,,OSW26A,"少なくとも29,000人。"
+MP042,UA,UA_total,context,defence_forces_strength,DFU (all defence forces),persons,2025-03,2025-03,reported_level,1050000.0,,,reported_official,,,,OSW25,公式に維持しているとされる水準。実働人数とは異なる可能性。
+MP043,UA,UA_front,core,frontline_strength,directly engaged on battlefront,persons,2025-03,2025-03,reported_level,,,300000.0,upper_bound,,,,OSW25,ウクライナ側推計。上限値。具体的定義・算出法非公表。
+MP044,UA,,,recruitment_requirement,personnel needed to restore unit strength,persons,2025-03,2025-03,requirement,300000.0,,,target,,,,OSW25,追加動員必要数。実績ではない。
+MP045,UA,,,unit_manning,DFU average unit manning,percent,2025-03,2025-03,reported_level,,70.0,,lower_bound,,,,OSW25,おそらく70%超。定員比。
+MP046,UA,,,unit_manning,frontline brigades,percent,2025-03,2025-03,reported_level,,50.0,60.0,range,,,,OSW25,ゼレンスキー発言を引用。
+MP047,UA,,,unit_manning,some severely undermanned brigades,percent,2025-03,2025-03,reported_level,30.0,,,approximate,,,,OSW25,非公式情報による一部部隊の水準。
+MP048,UA,UA_mobilization,context,mobilization_target,draft target,persons/month,2025-04,2025-04,monthly_target,30000.0,,,target,30000.0,,,SYR25,総司令官が目標であると確認。実績ではない。
+MP049,UA,UA_mobilization,context,mobilization_capacity,claimed mobilization capacity,persons/month,2025-06,2025-06,monthly_capacity,27000.0,,,reported_official,27000.0,,,ZELJUN25,can mobiliseとの発言。実績とは区別。
+MP050,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2025-10,2025-10,monthly_total,38000.0,,,estimated,38000.0,,,KLU_NOV,本文に明示された月別値。
+MP051,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2025-11,2025-11,monthly_total,36300.0,,,estimated,36300.0,,,KLU_DEC,本文に明示された月別値。
+MP052,RU,RU_contract,context,recruitment,new recruits,persons/month,2025-12,2025-12,monthly_rate,30000.0,,,approximate,30000.0,,,SCEEUS25,研究報告時点の概数。
+MP053,UA,UA_mobilization,proxy,recruitment,new recruits,persons/month,2025-12,2025-12,monthly_rate,,17000.0,24000.0,range,,17000.0,24000.0,SCEEUS25,研究報告時点の推計。
+MP054,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2026-01,2026-03,period_total,71216.0,,,estimated,23738.666666666668,,,KLU_FED,連邦支給件数。契約日とはずれ得る。
+MP055,RU,RU_contract,proxy,contract_bonus_payments,federal signing bonuses,payments,2026-01,2026-09,cumulative_total,240900.0,,,estimated,26766.666666666668,,,KLU_NOV,連邦支給件数。地方推計とは別。
+MP056,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-01,2026-03,period_total,79000.0,,,estimated,26333.333333333332,,,KLU_AUG,8月の遅延モデル改訂後の推計。
+MP057,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-01,2026-11,cumulative_total,327000.0,,,estimated,29727.272727272728,,,KLU_DEC,公表時点の累計。月別値や過去の公表値と丸め・改訂により一致しないことがある。
+MP058,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-01,2026-10,cumulative_total,297000.0,,,estimated,29700.0,,,KLU_NOV,公表時点の累計。月別値や過去の公表値と丸め・改訂により一致しないことがある。
+MP059,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-01,2026-08,cumulative_total,234000.0,,,estimated,29250.0,,,KLU_SEP,9月公表時点推計。後日改訂あり得る。
+MP060,RU,RU_front,core,frontline_strength,directly engaged on battlefront,persons,2026-02,2026-02,reported_level,,300000.0,400000.0,range,,,,OSW26,戦域全体70万人の内数。厳密な距離・兵科の定義なし。
+MP061,RU,RU_theater,core,theater_strength,Russian forces in Ukraine,persons,2026-02,2026-02,reported_level,700000.0,,,approximate,,,,OSW26,
+MP062,RU,RU_theater,core,theater_strength,grouping incl. operational reserve,persons,2026-02,2026-02,reported_level,,711000.0,712000.0,range,,,,SYR26FEB,過去6カ月ほぼ横ばいと説明。相手国軍推計。
+MP063,UA,UA_total,core,armed_forces_strength,AFU (armed forces only),persons,2026-02,2026-02,reported_level,800000.0,,,approximate,,,,OSW26,DFU全体105万人と集計範囲が違う。
+MP064,UA,UA_mobilization,core,mobilization,new mobilized personnel,persons/month,2026-02,2026-02,monthly_rate,,30000.0,34000.0,range,,30000.0,34000.0,ZEL26,ゼレンスキーの自国動員ペースの発言。
+MP065,UA,UA_mobilization,proxy,recruitment,AFU new personnel,persons/month,2026-02,2026-02,monthly_rate,,27000.0,30000.0,range,,27000.0,30000.0,OSW26,軍の80万人を維持するペース。
+MP066,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-04,2026-06,period_total,93000.0,,,estimated,31000.0,,,KLU_AUG,地方予算推計。
+MP067,UA,,,awol_personnel,individuals who absconded without authorization,persons,2026-04,2026-04,reported_level,200000.0,,,approximate,,,,OSW26A,フェドロフの推計を引用。発言の正確な対象日は本文不明。
+MP068,UA,,,desertion_during_training_share,desertions occurring during initial training,percent,2026-04,2026-04,reported_level,,80.0,,lower_bound,,,,OSW26A,80%超。全新規兵員の80%が脱走するという意味ではない。
+MP069,UA,,,frontline_personnel_share_of_authorized,brigade personnel operating directly on front line,percent,2026-04,2026-04,reported_level,,,30.0,upper_bound,,,,OSW26A,原文は定員の20～30%を超えない。厳密な下限はない。
+MP070,UA,UA_front,core,frontline_strength,troops deployed along front line,persons,2026-04,2026-04,reported_level,300000.0,,,approximate,,,,AP26,軍団司令官推計。直接戦闘員数とは定義が一致するとは限らない。
+MP071,UA,,,unit_manning,AFU average brigade manning,percent,2026-04,2026-04,reported_level,,40.0,60.0,range,,,,OSW26A,当局代表による。2025年のDFU平均と母集団が同じとは限らない。
+MP072,RU,RU_theater,core,theater_strength,Russian force grouping in Ukraine,persons,2026-06,2026-06,reported_level,,700000.0,,lower_bound,,,,PUTIN26,70万人超。原文のgroupingを戦域全体として分類。
+MP073,RU,RU_theater,core,theater_strength,offensive grouping in Ukraine,persons,2026-06,2026-06,reported_level,721300.0,,,estimated,,,,SYR26JUN,相手国総司令官による推計。
+MP074,RU,RU_front,core,frontline_strength,troops on front line,persons,2026-07,2026-07,reported_level,,400000.0,,lower_bound,,,,NYT26,40万人超。ウクライナ25万人と同じ記事・時期。
+MP075,RU,,,mobilized_strength_payroll_proxy,active mobilized soldiers (MoD + National Guard),persons,2026-07,2026-09,period_mean,104901.0,,,estimated,,,,KLU_MOB,改良された四半期推計。従来推計とは対象差があり得る。
+MP076,UA,UA_front,core,frontline_strength,troops on front line,persons,2026-07,2026-07,reported_level,250000.0,,,approximate,,,,NYT26,軍事分析者による推計。
+MP077,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-09,2026-09,monthly_total,31400.0,,,estimated,31400.0,,,KLU_NOV,本文に明示された月別値。
+MP078,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-10,2026-10,monthly_total,34000.0,,,estimated,34000.0,,,KLU_NOV,本文に明示された月別値。
+MP079,RU,RU_contract,core,contract_recruitment,new military contracts (regional-budget estimate),contracts,2026-11,2026-11,monthly_total,30200.0,,,estimated,30200.0,,,KLU_DEC,本文に明示された月別値。
+MP080,UA,UA_mobilization,core,mobilization,mobilized personnel entering forces,persons/month,2026-11,2026-11,monthly_rate,30000.0,,,reported_official,30000.0,,,RBC26NOV,約1年以上この水準との議員発言。個別月の観測値に展開しない。
+RUF001,RU,RU_front,proxy,RU_front,Combat troops in initial invading contingent,persons,2022-02,2022-02,reported_level,150000.0,,,approximate,,,,CAJ24,侵攻時の戦闘兵力。戦域全体19万人の内数。直接交戦中の人数と同義ではない。
+RUF002,RU,RU_theater,core,RU_theater,Initial invading contingent,persons,2022-02,2022-02,reported_level,190000.0,,,approximate,,,,CAJ24,RUF001の分母。既存ADD073の19万人と同水準。独立性不明。
+RUF003,RU,RU_front,context,RU_front,Combat units; autumn 2022 mobilized cohort only,persons,2022-12,2022-12,reported_level,77000.0,,,reported_official,,,,PUT22DEC,12月7日発言。部分動員兵のみ。全軍前線兵力として集計不可。
+RUF004,RU,RU_theater,context,RU_theater,Theater-deployed autumn 2022 mobilized cohort only,persons,2022-12,2022-12,reported_level,150000.0,,,reported_official,,,,PUT22DEC,RUF003の分母。全戦域兵力として集計不可。
+RUF005,RU,RU_front,proxy,RU_front,Combat troops in theater at time of writing,persons,2023-12,2023-12,reported_level,,150000.0,200000.0,range,,,,CAJ24,本文の2023年12月の記述から対象時期を推定。厳密な基準日は不明。前線配置全体とは限らない。
+RUF006,RU,RU_front,core,RU_front,Personnel committed to frontline combat formations,persons,2024,2024,reported_level,,300000.0,450000.0,range,,,,PETRAS26,本文29頁。2024年の概況で月・年末時点は不明。RUF007と対応。年平均として扱わない。
+RUF007,RU,RU_theater,core,RU_theater,Russian force group associated with operations against Ukraine,persons,2024,2024,reported_level,,600000.0,700000.0,range,,,,PETRAS26,本文29頁。RUF006の分母。月・年末時点は不明。年平均として扱わない。
+RUF008,RU,RU_front,core,RU_front,Russians facing Ukrainians on the frontlines,persons,2025-01,2025-01,reported_level,,400000.0,,lower_bound,,,,NYT25CSIS,2025-01-23 NYT推計をCSISが引用。40万人超（厳密な不等号）。NYT原文未確認。2026年7月NYTと独立した推計か不明。
+RUF009,RU,RU_front,context,RU_front,Assault units involved in hostilities on frontline,persons,2025-03,2025-03,reported_level,,200000.0,,lower_bound,,,,GUR25MAR,3月3日。突撃部隊限定の20万人超。通常の前線部隊全体と同一視しない。RUF010の内数。
+RUF010,RU,RU_theater,proxy,RU_theater,Ground component only; Rosgvardiya excluded,persons,2025-03,2025-03,reported_level,620000.0,,,approximate,,,,GUR25MAR,RUF009の分母。ロスグヴァルディヤ3.5万人やその他支援兵力は別。既存ADD082と同一発言で重複計上不可。
